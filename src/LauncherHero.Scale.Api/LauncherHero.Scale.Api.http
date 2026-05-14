@@ -1,0 +1,6 @@
+@LauncherHero.Scale.Api_HostAddress = http://localhost:5090
+
+GET {{LauncherHero.Scale.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

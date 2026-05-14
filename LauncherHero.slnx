@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LauncherHero.Scale.Api/LauncherHero.Scale.Api.csproj" />
+    <Project Path="src/LauncherHero.Scale.Application/LauncherHero.Scale.Application.csproj" />
+    <Project Path="src/LauncherHero.Scale.Domain/LauncherHero.Scale.Domain.csproj" />
+    <Project Path="src/LauncherHero.Scale.Infrastructure/LauncherHero.Scale.Infrastructure.csproj" />
+  </Folder>
+</Solution>

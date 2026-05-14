@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"d:\\\\Projects\\\\DotNet\\\\LauncherHero\\\\Scale\" -Recurse -Force | Select-Object @{Name=\"Path\";Expression={$_.FullName.Replace\\(\"d:\\\\Projects\\\\DotNet\\\\LauncherHero\\\\Scale\\\\\", \"\"\\)}} | Sort-Object Path | ForEach-Object { $_.Path })",
+      "Bash(dotnet add *)",
+      "Bash(dotnet build *)",
+      "Bash(Stop-Process -Id 23152 -Force -ErrorAction SilentlyContinue)",
+      "Bash(Start-Sleep -Seconds 1)",
+      "Bash(Set-Location \"d:\\\\Projects\\\\DotNet\\\\LauncherHero\\\\Scale\")",
+      "Bash(Select-Object -Last 10)"
+    ]
+  }
+}
